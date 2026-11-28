@@ -1,0 +1,36 @@
+{
+	"bmi-installation" : null,
+	"compiler-frontend-variant" : "GNU",
+	"compiler-id" : "GNU",
+	"compiler-simulate-id" : "",
+	"config" : "Release",
+	"cxx-modules" : {},
+	"database-info" : null,
+	"dir-cur-bld" : "/home/tejas/Desktop/cutefishOS/cutefish-aistudio/build/llama.cpp/vendor/hash",
+	"dir-cur-src" : "/home/tejas/Desktop/cutefishOS/cutefish-aistudio/third_party/llama.cpp/vendor/hash",
+	"dir-top-bld" : "/home/tejas/Desktop/cutefishOS/cutefish-aistudio/build",
+	"dir-top-src" : "/home/tejas/Desktop/cutefishOS/cutefish-aistudio",
+	"exports" : [],
+	"forward-modules-from-target-dirs" : [],
+	"include-dirs" : 
+	[
+		"/home/tejas/Desktop/cutefishOS/cutefish-aistudio/third_party/llama.cpp/vendor/hash/..",
+		"/home/tejas/Desktop/cutefishOS/cutefish-aistudio/third_party/llama.cpp/vendor/hash/."
+	],
+	"language" : "CXX",
+	"linked-target-dirs" : [],
+	"module-dir" : "/home/tejas/Desktop/cutefishOS/cutefish-aistudio/build/llama.cpp/vendor/hash/CMakeFiles/vendor-hash.dir",
+	"sources" : 
+	{
+		"llama.cpp/vendor/hash/CMakeFiles/vendor-hash.dir/hash.cpp.o" : 
+		{
+			"language" : "CXX",
+			"source" : "/home/tejas/Desktop/cutefishOS/cutefish-aistudio/third_party/llama.cpp/vendor/hash/hash.cpp"
+		},
+		"llama.cpp/vendor/hash/CMakeFiles/vendor-hash.dir/sha1/sha1.c.o" : 
+		{
+			"language" : "CXX",
+			"source" : "/home/tejas/Desktop/cutefishOS/cutefish-aistudio/third_party/llama.cpp/vendor/hash/sha1/sha1.c"
+		}
+	}
+}

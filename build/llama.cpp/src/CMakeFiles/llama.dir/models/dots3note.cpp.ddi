@@ -1,0 +1,11 @@
+{
+"rules": [
+{
+"primary-output": "llama.cpp/src/CMakeFiles/llama.dir/models/dots3note.cpp.o",
+"requires": [
+]
+}
+],
+"version": 0,
+"revision": 0
+}

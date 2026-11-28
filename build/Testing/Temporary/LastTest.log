@@ -1,0 +1,19 @@
+Start testing: Nov 28 12:02 IST
+----------------------------------------------------------
+1/1 Testing: core_tests
+1/1 Test: core_tests
+Command: "/home/tejas/Desktop/cutefishOS/cutefish-aistudio/build/cutefish-aistudio-tests"
+Directory: /home/tejas/Desktop/cutefishOS/cutefish-aistudio/build
+"core_tests" start time: Nov 28 12:02 IST
+Output:
+----------------------------------------------------------
+All cutefish-aistudio core tests passed!
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"core_tests" end time: Nov 28 12:02 IST
+"core_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Nov 28 12:02 IST

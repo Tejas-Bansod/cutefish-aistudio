@@ -1,0 +1,11 @@
+{
+"rules": [
+{
+"primary-output": "llama.cpp/vendor/hash/CMakeFiles/vendor-hash.dir/sha1/sha1.c.o",
+"requires": [
+]
+}
+],
+"version": 0,
+"revision": 0
+}

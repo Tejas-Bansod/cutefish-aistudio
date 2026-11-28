@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=Cutefish AI Studio
+Comment=Manage local AI models and test prompts
+Exec=cutefish-aistudio-gui
+Icon=cutefish-aistudio
+Type=Application
+Categories=Development;Utility;

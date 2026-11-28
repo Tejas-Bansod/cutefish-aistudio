@@ -1,0 +1,21 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/tejas/Desktop/cutefishOS/cutefish-aistudio/build/cmake_install.cmake",
+		"/home/tejas/Desktop/cutefishOS/cutefish-aistudio/build/toolkit-base/cmake_install.cmake",
+		"/home/tejas/Desktop/cutefishOS/cutefish-aistudio/build/llama.cpp/cmake_install.cmake",
+		"/home/tejas/Desktop/cutefishOS/cutefish-aistudio/build/llama.cpp/ggml/cmake_install.cmake",
+		"/home/tejas/Desktop/cutefishOS/cutefish-aistudio/build/llama.cpp/ggml/src/cmake_install.cmake",
+		"/home/tejas/Desktop/cutefishOS/cutefish-aistudio/build/llama.cpp/ggml/src/ggml-cpu/cmake_install.cmake",
+		"/home/tejas/Desktop/cutefishOS/cutefish-aistudio/build/llama.cpp/src/cmake_install.cmake",
+		"/home/tejas/Desktop/cutefishOS/cutefish-aistudio/build/llama.cpp/vendor/cmake_install.cmake",
+		"/home/tejas/Desktop/cutefishOS/cutefish-aistudio/build/llama.cpp/vendor/hash/cmake_install.cmake",
+		"/home/tejas/Desktop/cutefishOS/cutefish-aistudio/build/llama.cpp/vendor/miniaudio/cmake_install.cmake",
+		"/home/tejas/Desktop/cutefishOS/cutefish-aistudio/build/llama.cpp/vendor/nlohmann/cmake_install.cmake",
+		"/home/tejas/Desktop/cutefishOS/cutefish-aistudio/build/llama.cpp/vendor/sheredom/cmake_install.cmake",
+		"/home/tejas/Desktop/cutefishOS/cutefish-aistudio/build/llama.cpp/vendor/stb/cmake_install.cmake",
+		"/home/tejas/Desktop/cutefishOS/cutefish-aistudio/build/whisper.cpp/cmake_install.cmake",
+		"/home/tejas/Desktop/cutefishOS/cutefish-aistudio/build/whisper.cpp/src/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

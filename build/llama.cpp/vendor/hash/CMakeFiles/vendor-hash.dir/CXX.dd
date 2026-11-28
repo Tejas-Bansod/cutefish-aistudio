@@ -1,0 +1,5 @@
+ninja_dyndep_version = 1.0
+build llama.cpp/vendor/hash/CMakeFiles/vendor-hash.dir/hash.cpp.o: dyndep
+
+build llama.cpp/vendor/hash/CMakeFiles/vendor-hash.dir/sha1/sha1.c.o: dyndep
+

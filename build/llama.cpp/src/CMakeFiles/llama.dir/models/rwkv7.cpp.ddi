@@ -1,0 +1,11 @@
+{
+"rules": [
+{
+"primary-output": "llama.cpp/src/CMakeFiles/llama.dir/models/rwkv7.cpp.o",
+"requires": [
+]
+}
+],
+"version": 0,
+"revision": 0
+}

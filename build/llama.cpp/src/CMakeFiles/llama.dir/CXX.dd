@@ -1,0 +1,445 @@
+ninja_dyndep_version = 1.0
+build llama.cpp/src/CMakeFiles/llama.dir/llama.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/llama-adapter.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/llama-arch.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/llama-batch.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/llama-chat.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/llama-context.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/llama-cparams.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/llama-grammar.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/llama-graph.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/llama-hparams.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/llama-impl.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/llama-io.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/llama-kv-cache.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/llama-kv-cache-iswa.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/llama-kv-cache-dsa.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/llama-kv-cache-dsa-iswa.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/llama-kv-cache-msa.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/llama-kv-cache-dsv4.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/llama-memory.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/llama-moe-cache.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/llama-memory-hybrid.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/llama-memory-hybrid-iswa.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/llama-memory-hybrid-idx.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/llama-memory-recurrent.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/llama-mmap.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/llama-model-loader.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/llama-model-saver.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/llama-model.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/llama-quant.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/llama-sampler.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/llama-vocab.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/unicode-data.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/unicode.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/afmoe.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/apertus.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/arcee.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/arctic.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/arwkv7.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/baichuan.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/bailingmoe.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/bailingmoe2.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/bailingmoe3.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/beam.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/bert.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/bitnet.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/bloom.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/chameleon.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/chatglm.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/clef.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/clip.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/clover-moe.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/codeshell.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/cogvlm.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/cohere2.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/cohere2moe.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/command-r.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/dbrx.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/deci.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/deepseek.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/deepseek2.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/deepseek2ocr.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/deepseek32.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/deepseek4.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/deepseek41.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/delta-net-base.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/dflash.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/dflash2.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/domyn-edge.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/dots1.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/dots3note.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/dream.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/dspark.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/eagle3.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/ernie4-5-moe.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/ernie4-5.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/eurobert.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/exaone-moe.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/exaone.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/exaone4.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/falcon-h1.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/falcon.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/flint.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/gemma-embedding.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/gemma-embedding2.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/gemma.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/gemma2.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/gemma3.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/gemma3n.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/gemma4-assistant.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/gemma4.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/glm-dsa.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/glm4-moe.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/glm4.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/glm5-next.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/gpt2.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/gptneox.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/granite-hybrid.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/granite-moe.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/granite-swa.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/granite-switch.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/granite.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/grok.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/grovemoe.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/hrm-text.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/hunyuan-dense.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/hunyuan-moe.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/hunyuan-vl.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/hy-v3.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/hy-v4-flash.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/hy-v4.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/inkling2-loop.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/inkling2.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/internlm2.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/jais.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/jais2.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/jamba.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/jina-bert-v2.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/jina-bert-v3.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/k2-horizon.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/kimi-k3.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/kimi-k31.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/kimi-linear.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/kokoro.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/kolibri1.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/laguna.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/lfm-base.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/lfm2.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/lfm2moe.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/lfm3.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/lilicorr.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/limite.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/llada-moe.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/llada.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/llama-embed.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/llama.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/llama4.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/maincoder.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/maion-coder.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/mamba-base.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/mamba.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/mamba2.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/maple.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/mellum.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/metis16.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/mimo2.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/minicpm.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/minicpm3.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/minimax-01.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/minimax-m2.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/minimax-m3.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/mistral-large4.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/mistral3.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/mistral4.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/modern-bert.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/moshi.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/mpt.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/muse-glimmer.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/muse-spark.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/nanbeige.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/nemotron-h-moe.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/nemotron-h.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/nemotron.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/neo-bert.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/nomic-bert-moe.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/nomic-bert.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/olmo.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/olmo2.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/olmoe.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/openai-moe.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/openelm.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/orion.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/paddleocr.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/pangu-embed.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/phi2.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/phi3.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/phimoe.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/plamo.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/plamo2.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/plamo3.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/plm.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/pockettts.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/qwen.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/qwen2.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/qwen2moe.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/qwen2vl.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/qwen3.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/qwen35.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/qwen35moe.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/qwen3moe.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/qwen3next.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/qwen3tts.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/qwen3vl.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/qwen3vlmoe.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/qwen4exp.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/raon1-mini.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/refact.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/ricursive.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/rnd1.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/rwkv6-base.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/rwkv6.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/rwkv6qwen2.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/rwkv7-base.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/rwkv7.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/seed-oss.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/sensenova-u1.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/smallthinker.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/smollm3.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/spark2-5.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/stablelm.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/starcoder.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/starcoder2.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/step35.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/t5.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/t5encoder.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/talkie.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/tiny-voca.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/vllm-decision2.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/wavtokenizer-dec.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/xing4-0.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/xverse.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/zaya1.cpp.o: dyndep
+
+build llama.cpp/src/CMakeFiles/llama.dir/models/zonos3.cpp.o: dyndep
+

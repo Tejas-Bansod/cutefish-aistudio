@@ -1,0 +1,11 @@
+{
+"rules": [
+{
+"primary-output": "llama.cpp/src/CMakeFiles/llama.dir/models/hy-v3.cpp.o",
+"requires": [
+]
+}
+],
+"version": 0,
+"revision": 0
+}

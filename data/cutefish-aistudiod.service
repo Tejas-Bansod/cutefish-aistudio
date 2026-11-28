@@ -1,0 +1,11 @@
+[Unit]
+Description=Cutefish AI Studio Local Inference Daemon
+After=graphical-session.target
+
+[Service]
+ExecStart=/usr/bin/cutefish-aistudiod
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=default.target

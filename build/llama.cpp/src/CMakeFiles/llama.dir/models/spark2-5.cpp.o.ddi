@@ -1,0 +1,11 @@
+{
+"rules": [
+{
+"primary-output": "llama.cpp/src/CMakeFiles/llama.dir/models/spark2-5.cpp.o",
+"requires": [
+]
+}
+],
+"version": 0,
+"revision": 0
+}
